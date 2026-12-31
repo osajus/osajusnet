@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Osajus logo">
+<rect width="64" height="64" rx="12.8" fill="#12151F"/>
+<g transform="translate(-2.63 -2.13) scale(0.0667)">
+<polygon points="364.0,512 414.2,468 622.2,468 660.0,512 609.8,556 401.8,556" fill="#2A3044"/>
+<polygon points="407.7,200 457.8,156 665.8,156 703.7,200 653.5,244 445.5,244" fill="#E6EAF6"/>
+<polygon points="710.6,208 748.4,252 719.3,460 669.1,504 631.3,460 660.4,252" fill="#E6EAF6"/>
+<polygon points="666.9,520 704.7,564 675.6,772 625.4,816 587.6,772 616.7,564" fill="#E6EAF6"/>
+<polygon points="320.3,824 370.5,780 578.5,780 616.3,824 566.2,868 358.2,868" fill="#E6EAF6"/>
+<polygon points="354.9,520 392.7,564 363.6,772 313.4,816 275.6,772 304.7,564" fill="#E6EAF6"/>
+<polygon points="398.6,208 436.4,252 407.3,460 357.1,504 319.3,460 348.4,252" fill="#E6EAF6"/>
+<circle cx="739.1" cy="822.4" r="58" fill="#FF8262"/></g></svg>
